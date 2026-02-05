@@ -10,21 +10,39 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     height: 100vh;
     margin: 0;
     background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
     color: #fff;
     text-align: center;
+    padding-top: 50px;
   }
   h1 {
     font-size: 48px;
     margin-bottom: 40px;
   }
-  button {
-    padding: 20px 50px;
-    font-size: 24px;
+  #returnBtn {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background: #333;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.4);
+    transition: background 0.2s;
+  }
+  #returnBtn:hover {
     background: #444;
+  }
+  button#pressButton {
+    padding: 20px 60px;
+    font-size: 24px;
+    background: #d9534f;
     color: #fff;
     border: none;
     border-radius: 12px;
@@ -32,8 +50,8 @@
     box-shadow: 0 4px 12px rgba(0,0,0,0.5);
     transition: transform 0.2s, background 0.2s;
   }
-  button:hover {
-    background: #555;
+  button#pressButton:hover {
+    background: #c9302c;
     transform: scale(1.05);
   }
   #result {
@@ -44,8 +62,9 @@
 </head>
 <body>
 
+<button id="returnBtn" onclick="location.href='https://revisionsite.netlify.app'">Return to Website</button>
 <h1>Days Since Last Jerk</h1>
-<button id="pressButton">I haven't jerked</button>
+<button id="pressButton">I Have Jerked</button>
 <div id="result">It has been 0 days since you last pressed the button.</div>
 
 <script>
